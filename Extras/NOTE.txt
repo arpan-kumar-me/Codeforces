@@ -19,3 +19,11 @@ o(log10(n))
 // CEIL FUNCTION 
 // double num1 = 3.5;
 // int result1 = ceil(num1); (result1 = 4)
+
+//      else{
+        cout << "NO" << i_melody <<endl;
+        goto end;
+        }
+        cout << "YES" << i_melody <<endl;
+        end:
+        continue;
